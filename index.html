@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>研究结论 | 宽基 ETF 月度动量</title><style>
+:root{color-scheme:light;--ink:#172637;--muted:#42556a;--line:#dbe4e9;--paper:#fff;
+--accent:#075c57;--wash:#edf5f3}*{box-sizing:border-box}
+body{margin:0;background:#eff3f6;color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,
+"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+main{max-width:1100px;margin:30px auto;background:var(--paper);padding:32px 42px;border-top:5px solid var(--accent)}
+main.note{max-width:900px}
+h1{font-size:clamp(26px,5vw,39px);line-height:1.2;margin:5px 0 9px}
+h2{font-size:20px;margin:24px 0 6px}p{margin:6px 0 10px}.eyebrow{font-size:13px;font-weight:700;color:var(--accent)}
+.meta,small,footer{color:var(--muted);font-size:13px}
+strong{font-weight:700}.lead{background:var(--wash);border-left:3px solid var(--accent);padding:11px 15px;margin:15px 0}
+a{color:var(--accent);text-underline-offset:3px}
+nav{display:flex;gap:18px;flex-wrap:wrap;margin:12px 0}
+.legend{display:flex;gap:15px;flex-wrap:wrap;font-size:14px;margin:10px 0}
+.swatch{display:inline-block;width:20px;border-top:3px solid;margin-right:5px;vertical-align:middle}
+.charts{display:grid;grid-template-columns:1fr 1fr;gap:18px}figure{margin:0;border:1px solid var(--line);padding:10px}
+figcaption{padding:0 6px;font-size:14px}.plot{display:block;width:100%;height:auto}
+.plot text{fill:var(--muted);font-size:12px;font-family:inherit}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{text-align:right;border-bottom:1px solid var(--line);padding:5px 9px;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}thead{background:#f1f5f7}.table{overflow-x:auto}
+footer{margin-top:14px;padding-top:10px;border-top:1px solid var(--line)}
+@media(max-width:700px){main{margin:0;padding:20px 15px}.charts{grid-template-columns:1fr}
+th,td{padding:5px 4px}}
+@page{size:A4;margin:12mm}
+@media print{body{background:white;font-size:11pt}main,main.note{margin:0;padding:0;max-width:none;border:none}
+nav{display:none}h1{font-size:26pt}h2{font-size:14pt;margin:11px 0 4px}.lead{margin:8px 0}
+th,td{padding:4px 8px}footer{margin-top:9px}section,figure,table{break-inside:avoid}}
+</style></head>
+<body><main class="note"><div class="eyebrow">研究结论 · 2023-01-03 至 2026-10-30</div>
+        <h1>宽基 ETF 月度动量</h1>
+        <p class="lead"><strong>这条规则在 46 个测试月里跑赢等权 20 次，累计落后
+        16.68 个百分点。</strong>
+        轮动 -3.64%，同池等权 +13.04%，固定权重 +12.71%。</p>
+        <p>上月末按含分红的过去第 60 至第 5 个交易日收益排名，选前两只等权，
+        月初按开盘价模拟成交。主结果为买卖各扣 10 bp。</p>
+        <section><h2>2026-07 为什么跑输</h2>
+        <p>本月轮动 -21.37%，等权 -13.69%，
+        固定权重 -13.62%。相对等权的差值为 -7.68 个百分点。
+        月初选中创业板（动量 +32.3%，开盘后权重 50%）、中证1000（动量 +15.0%，开盘后权重 50%）。</p>
+        <p>相对落后的主要来源是持仓集中。创业板 -6.82 个百分点、中证1000 -5.99 个百分点，其余持仓差异抵消了部分损失。</p>
+        <div class="table"><table><thead><tr><th scope="col">月度收益贡献（百分点）</th><th scope="col">轮动</th><th scope="col">等权</th><th scope="col">差值</th></tr></thead><tbody><tr><td>创业板</td><td>-11.38</td><td>-4.56</td><td>-6.82</td></tr><tr><td>上证50</td><td>+0.00</td><td>-0.32</td><td>+0.32</td></tr><tr><td>沪深300</td><td>+0.00</td><td>-1.46</td><td>+1.46</td></tr><tr><td>中证500</td><td>+0.00</td><td>-3.35</td><td>+3.35</td></tr><tr><td>中证1000</td><td>-9.99</td><td>-4.00</td><td>-5.99</td></tr><tr><td>交易成本</td><td>-0.001</td><td>-0.002</td><td>+0.001</td></tr></tbody></table></div>
+        </section><section><h2>证据能说明什么</h2>
+        <p><strong>支持假设的观察。</strong>2026-10 相对等权领先 7.54 个百分点，
+        是本测试段领先幅度最大的月份。<strong>削弱假设的证据。</strong>
+        两个基准在整个测试期都领先，零交易成本下轮动累计也只有 -0.58%，
+        等权为 +13.26%。2026-07 的单月落后主要来自组合暴露。</p>
+        <p><strong>数据还回答不了的问题。</strong>五只 ETF 固定池和一段历史测试难以判断
+        收益差异是否可泛化。日线也无法估计集合竞价排队、实时滑点和规模容量。
+        月度归因说明差异来自哪些持仓，市场下跌原因需要另外验证。</p></section>
+        <nav><a href="nav.html">净值对照</a><a href="trades.csv">调仓明细</a>
+        <a href="daily-pnl.csv">日度归因</a></nav>
+        <footer>开发期 2017-07-03 至 2022-12-30。固定权重为 创业板 22.7%、上证50 22.0%、沪深300 20.5%、中证500 11.4%、中证1000 23.5%。
+        结果用于研究展示。<a href="https://doi.org/10.1111/j.1540-6261.1993.tb04702.x">动量研究原文</a> ·
+        <a href="https://escholarship.org/uc/item/4w1110bb">回测过拟合研究</a></footer></main></body></html>
